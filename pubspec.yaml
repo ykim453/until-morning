@@ -1,0 +1,17 @@
+name: morning
+description: 기상 시간까지 배터리가 얼마나 남을지 예측하는 안드로이드 알람 앱
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.10.0
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
