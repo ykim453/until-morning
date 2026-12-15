@@ -23,7 +23,6 @@ import android.view.ViewGroup.LayoutParams.MATCH_PARENT
 import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 import android.view.Window
 import android.view.WindowInsets
-import android.view.WindowInsetsController
 import android.view.WindowManager
 import android.widget.Button
 import android.widget.LinearLayout
@@ -84,10 +83,6 @@ class RingActivity : Activity() {
                 v.setPadding(edges.left, edges.top, edges.right, edges.bottom)
                 insets
             }
-            window.insetsController?.setSystemBarsAppearance(
-                0, WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS or
-                    WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS
-            )
         } else {
             window.decorView.systemUiVisibility = 0
             window.statusBarColor = night
