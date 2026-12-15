@@ -54,7 +54,7 @@ class MainActivity : FlutterActivity() {
 
     override fun onCreate(state: Bundle?) {
         super.onCreate(state)
-        if (Alarms.scheduledAt(this) > System.currentTimeMillis()) Alarms.restore(this)
+        Alarms.restore(this)
     }
 
     override fun onStart() {
